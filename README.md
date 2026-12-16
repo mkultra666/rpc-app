@@ -1,6 +1,8 @@
 # App de RPC (ejemplo)
 
-Ejemplo funcional de la app de Rave Parties Corp para iPhone y Android. **Uso interno: no publicar.** La idea es no mostrarle a la competencia qué va a hacer la app antes de que salga.
+Ejemplo funcional de la app de Rave Parties Corp para iPhone y Android.
+
+**Verla online, dentro de un celular:** https://mkultra666.github.io/rpc-app/telefono/
 
 ## Verla
 
@@ -8,10 +10,10 @@ Ejemplo funcional de la app de Rave Parties Corp para iPhone y Android. **Uso in
 cd app-rpc
 npm install            # la primera vez
 npm run export:web     # arma la versión web en dist/
-npm run preview        # abrí http://localhost:8090/telefono
+npm run preview        # abrí http://localhost:8090/rpc-app/telefono/
 ```
 
-En `/telefono` la app se ve dentro de un iPhone. Para probarla en un celular de verdad, instalá **Expo Go**, corré `npx expo start` y escaneá el QR que aparece. El celular y la compu tienen que estar en la misma red.
+En `telefono/` la app se ve dentro de un iPhone. Cada cambio que se sube a `main` se publica solo en GitHub Pages. Para probarla en un celular de verdad, instalá **Expo Go**, corré `npx expo start` y escaneá el QR que aparece. El celular y la compu tienen que estar en la misma red.
 
 ## Qué tiene
 

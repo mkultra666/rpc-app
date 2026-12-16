@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>App de RPC · vista en celular</title>
-  <link rel="icon" href="/favicon.ico" />
+  <link rel="icon" href="../favicon.ico" />
   <style>
     :root { color-scheme: dark; }
     * { box-sizing: border-box; }
@@ -43,15 +43,16 @@
         <li><b>04</b>Radio RPC: los sets de Javi en random</li>
         <li><b>05</b>Vos: perfil, QR de ingreso y pasaporte</li>
       </ul>
-      <div class="note">Uso interno · no publicar (no mostrar a la competencia)</div>
+      <div class="note">Ejemplo · datos de muestra</div>
     </div>
     <div class="phone">
       <span class="btn" style="left:-6px;top:170px;height:34px"></span>
       <span class="btn" style="left:-6px;top:230px;height:64px"></span>
       <span class="btn" style="left:-6px;top:306px;height:64px"></span>
       <span class="btn" style="right:-6px;top:250px;height:96px"></span>
-      <div class="screen"><iframe src="/" title="App de RPC"></iframe></div>
+      <div class="screen"><iframe id="app" title="App de RPC"></iframe></div>
     </div>
   </div>
+  <script>document.getElementById('app').src = location.pathname.replace(/telefono\/?$/, '')</script>
 </body>
 </html>

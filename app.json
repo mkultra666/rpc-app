@@ -36,7 +36,8 @@
     ],
     "scheme": "rpc",
     "experiments": {
-      "typedRoutes": true
+      "typedRoutes": true,
+      "baseUrl": "/rpc-app"
     },
     "splash": {
       "image": "./assets/rpc/alien.png",

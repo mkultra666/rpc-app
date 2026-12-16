@@ -13,7 +13,7 @@ npm run export:web     # arma la versión web en dist/
 npm run preview        # abrí http://localhost:8090/rpc-app/telefono/
 ```
 
-En `telefono/` la app se ve dentro de un iPhone. Cada cambio que se sube a `main` se publica solo en GitHub Pages. Para probarla en un celular de verdad, instalá **Expo Go**, corré `npx expo start` y escaneá el QR que aparece. El celular y la compu tienen que estar en la misma red.
+En `telefono/` la app se ve dentro de un iPhone. Para actualizar la versión online: `npm run deploy` (publica en la rama `gh-pages`). Para probarla en un celular de verdad, instalá **Expo Go**, corré `npx expo start` y escaneá el QR que aparece. El celular y la compu tienen que estar en la misma red.
 
 ## Qué tiene
 

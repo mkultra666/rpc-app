@@ -33,7 +33,8 @@
     "web": "expo start --web",
     "export:web": "expo export --platform web",
     "typecheck": "tsc --noEmit",
-    "preview": "node preview/serve.mjs"
+    "preview": "node preview/serve.mjs",
+    "deploy": "sh preview/deploy.sh"
   },
   "private": true
 }
